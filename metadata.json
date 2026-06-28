@@ -1,0 +1,6 @@
+{
+  "name": "Star College Portal",
+  "description": "Official portal app for Star College & Academy Haroonabad Campus, providing access to schedules, grades, directories, fees, and campus map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
